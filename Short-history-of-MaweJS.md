@@ -4,7 +4,7 @@ The roots of MaweJS lie around 2005. From around -95 I was drawing cartoons. I h
 
 I started to wonder, that if I like to tell a story, do I really need to draw it?
 
-My first real text-only stories date are around 2005.
+My first real text-only stories date around 2005.
 
 At first I wrote them on regular text editor. I can't remember which one, but I am a programmer and used the same editor for both codes and stories, so a good bet would be gedit.
 
