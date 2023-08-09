@@ -1,5 +1,3 @@
-# Short History of MaweJS
-
 ## Early Years
 
 The roots of MaweJS lie around 2005. From around -95 I was drawing cartoons. I hated to draw 'intermediate panels', panels that only take the story forward but have no interesting graphical elements. I started to replace them with text. Eventually I replaced more and more panels with text, until the cartoons were more like graphic novels in that sense, that they were more text and less pictures.
