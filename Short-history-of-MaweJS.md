@@ -52,7 +52,7 @@ Meet [Mawe (My/Markus' Advanced Writer's Editor)](https://github.com/mkoskim/maw
 
 Mawe keeps the story internally in a tree just like MOE (and other structured editors), but it expands the tree to a text block to edit the story.
 
-My first sketches really did literally what I said. I created a GTK group and inside it, I created one TextArea for each scene. I added together the checkbox to include/exclude it from draft, and then another TextArea containing the scene descriptor.
+My first sketches really did literally what I said. I created a GTK group and inside it, I created one TextArea for each scene. I added together the checkbox to include/exclude it from draft, and then another TextArea containing the scene description (synopsis).
 
 I fought a long time with all sorts of issues due this approach. For example, just listing the scenes to a GTK Group does not take care about the scene grouping. Other hard issue was cursor movement: I wanted arrow and page keys to work, and spent lots of time to catch the keys and decide where to go.
 
@@ -77,8 +77,6 @@ MawePY (Mawe written with Python/GTK) is really a great story editor! Honestly! 
 Its only drawback is that it was written with Python and GTK. As such, it can only be used "off-the-shelf" by Linux users. And even more importantly, while following the GTK development, I realized that GTK is not going to get big face-lifts anymore. Its main purpose is to make accessory software for Linux. I jealously looked the HTML, CSS and JavaScript front getting more and more features, which I could have lots of use in MawePY.
 
 MawePY really has lots of unfinished featuress. It does not have DnD-able index like MOE did. But the sole reason for those missing features is that I realized that going with Python/GTK won't take me anywhere.
-
-
 
 ## MaweJS
 
