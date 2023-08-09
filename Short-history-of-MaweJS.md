@@ -52,7 +52,7 @@ Meet [Mawe (My/Markus' Advanced Writer's Editor)](https://github.com/mkoskim/maw
 
 Mawe keeps the story internally in a tree just like MOE (and other structured editors), but it expands the tree to a text block to edit the story.
 
-My first sketches really did literally what I said. I created a GTK group and inside it, I created one TextArea for each scene. I added together the checkbox to include/exclude it from draft, and then another TextArea containing the scene description (synopsis).
+My first sketches really did literally what I said. I created a GTK Group and inside it, I created one TextArea for each scene. I added together the checkbox to include/exclude it from draft, and then another TextArea containing the scene description (synopsis).
 
 I fought a long time with all sorts of issues due this approach. For example, just listing the scenes to a GTK Group does not take care about the scene grouping. Other hard issue was cursor movement: I wanted arrow and page keys to work, and spent lots of time to catch the keys and decide where to go.
 
