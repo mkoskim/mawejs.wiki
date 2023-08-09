@@ -72,6 +72,10 @@ MawePY (Mawe written with Python/GTK) is really a great story editor! Honestly! 
 
 Its only drawback is that it was written with Python and GTK. As such, it can only be used "off-the-shelf" by Linux users. And even more importantly, while following the GTK development, I realized that GTK is not going to get big face-lifts anymore. Its main purpose is to make accessory software for Linux. I jealously looked the HTML, CSS and JavaScript front getting more and more features, which I could have lots of use in MawePY.
 
+MawePY really has lots of unfinished featuress. It does not have DnD-able index like MOE did. But the sole reason for those missing features is that I realized that going with Python/GTK won't take me anywhere.
+
+
+
 ## MaweJS
 
 At this point it is good to understand, that text and story editors like MOE, MawePY, Notepad and Manuskript, are not really programming challenges. They don't contain any really difficult algorithms inside. They are much more a User Interface challenges. The real challenge is to make the internal story representation as easy and fluent to edit as possible.
