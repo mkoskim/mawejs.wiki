@@ -56,9 +56,9 @@ I fought a long time with all sorts of issues due this approach. For example, ju
 
 It was doomed right from the beginning. I realized that I need to get the scenes for editing in one single TextArea. That really helps with cursor movement, but you still have problems with scene grouping. To solve that, I added special paragraphs, "scene breaks", so that when switching the TextArea buffer back to tree I would know where scenes start and end.
 
-With this feature, you can edit your story just like in Notepad, Word or Googledocs. What makes Mawe different from Notepad, Word and Googledocs, is that it still has the DnD-able index to reorganize your story just like MOE had.
+With this feature, you can edit your story just like in Notepad, Word or Googledocs. What makes Mawe different from Notepad, Word and Googledocs, is that it still has (in principle) the DnD-able index to reorganize your story just like MOE had.
 
-With Mawe, I also ditched the idea of arbitrary deep trees. Mawe has two layers: parts and scenes.
+With Mawe, I also ditched the idea of arbitrary deep trees. Mawe has two layers: parts and scenes (in principle; MawePY UI can handle just one part).
 
 Why the group of scenes was named as "part"? yWriter uses "chapter" for that purpose. There are three reasons:
 
