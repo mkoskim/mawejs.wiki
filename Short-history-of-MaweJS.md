@@ -50,7 +50,7 @@ To overcome the real drawback of MOE, I was thinking, that hey, this is software
 
 Meet [Mawe (My/Markus' Advanced Writer's Editor)](https://github.com/mkoskim/mawe)
 
-What Mawe does is, that it keeps the story internally in a tree, just like MOE (and other structured editors) do, but it expands the tree for editing the story.
+Mawe keeps the story internally in a tree just like MOE (and other structured editors), but it expands the tree to a text block to edit the story.
 
 My first sketches really did literally what I said. I created a GTK group and inside it, I created one TextArea for each scene. I added together the checkbox to include/exclude it from draft, and then another TextArea containing the scene descriptor.
 
