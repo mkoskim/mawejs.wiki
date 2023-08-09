@@ -46,7 +46,7 @@ Because of this, with MaweJS, not only I have already an export preview - I also
 
 ## MAWE, My/Markus' Advanced Writer's Editor
 
-I was thinking, that hey, this is software, can't it just put all the scenes in one element, following each other, and edit them there? Just list them like they are listed in the index, and place a TextBox to edit them?
+To overcome the real drawback of MOE, I was thinking, that hey, this is software, can't it just put all the scenes in one element, following each other, and edit them there? Just list them like they are listed in the index, and place a TextBox to edit them?
 
 Meet [Mawe (My/Markus' Advanced Writer's Editor)](https://github.com/mkoskim/mawe)
 
