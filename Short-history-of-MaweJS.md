@@ -40,7 +40,9 @@ The other drawback - believe or not! - was the arbitrary deep tree structure. I 
 
 The real drawback in MOE - just like other similarly operating software like yWriter, Manuskript and Scrivener - is that you are looking your story from very, very narrow window. You craft it seeing just one scene at time. If you get ideas to other scenes while writing, you need to go to that scene, add it there, and get back.
 
-Getting the touch to entire story, in MOE you need to export it to RTF, open it with OpenOffice and get back to editor to fix it. More modern structured editors probably have "draft preview" feature, where you can read your full draft without needing to export it. 
+Getting the touch to entire story, in MOE you need to export it to RTF, open it with OpenOffice and get back to editor to fix it. More modern structured editors probably have "draft preview" feature, where you can read your full draft without needing to export it.
+
+Because of this, with MaweJS, not only I have already an export preview - I also eventually [want it editable](https://github.com/mkoskim/mawejs/issues/60)!
 
 ## MAWE, My/Markus' Advanced Writer's Editor
 
