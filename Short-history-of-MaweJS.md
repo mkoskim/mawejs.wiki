@@ -34,6 +34,8 @@ MOE is structured editor just like yWriter, Manuskript and Scrivener. It differs
 
 MOE has some nice features. For example, compared to software like yWriter, MOE has much more flexible way to make scenes. Pressing `Alt-X` at the middle of the scene will split the scene at that point. Pressing `Alt-M` will merge this scene to its predecessor. Or was it vice versa, scene was merged to its precedessor, can't remember anymore (MOE does not start in modern Linux/Python systems, so I have not used it in years).
 
+NOTE: Now I remember. It was just the other way, pressing `Alt-M` merged the scene to its precedessor. Why this way? Because this way the cursor stayed at the merged part, and if you pressed `Alt-X` right after, you got the same situation as before (except that the scene description was now merged to previous one, and `Alt-X` didn't split descriptions)
+
 The other drawback - believe or not! - was the arbitrary deep tree structure. I made it because why not? The GTK TreeView component don't care how deep your tree is. But eventually it became very clear to me, why yWriter and other such writer's editors have fixed tree depth (yWriter has chapters which can contain scenes; nothing more).
 
 The real drawback in MOE - just like other similarly operating software like yWriter, Manuskript and Scrivener - is that you are looking your story from very, very narrow window. You craft it seeing just one scene at time. If you get ideas to other scenes while writing, you need to go to that scene, add it there, and get back.
