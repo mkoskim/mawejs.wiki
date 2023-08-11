@@ -1,15 +1,15 @@
 # MaweJS
 
-Looking for an editor for your story? Notepad, Word and Googledocs are too little,
-and Scrivener, Manuskript and yWriter are too much? You like Word-style text editors
-to write stories, but with larger stories it becomes difficult to restructure it.
-You have tried Scrivener-style editors, but you hate how you need to set up so
-many things before starting to write, and you feel uncomfortable editing your
-story scene-by-scene, you'd like to add things here and there.
+Looking for an editor for your story?
+
+Notepad, Word and Googledocs are too little, Scrivener, Manuskript and yWriter are too much?
+
+You like Word-style text editors to write stories, but with larger stories it becomes difficult
+to restructure it. You have tried Scrivener-style editors, but you hate how you need to set up so
+many things before starting to write, and you feel uncomfortable editing your story scene-by-scene,
+you'd like to add things here and there.
 
 How about trying MaweJS?
-
-Mawe is meant for writing stories - not press articles, blog posts, technical documents or anything else but stories. That means it has tools to split the text mass to somewhat manageable pieces, and keep "meta text" - plans, sketches and such - together with the final result (story itself).
 
 ## MaweJS, Story Editor for Plantsers
 
@@ -28,6 +28,11 @@ a planner.
 Sadly, neither Notepad nor Scrivener fully support plantsers. That's why I needed
 a tool for myself, that's why I wrote Mawe with Python/GTK, and now with
 ElectronJS, Javascript and React.
+
+Mawe is meant for writing stories - not press articles, blog posts, technical documents or
+anything else but stories. It means it has tools to split the text mass to somewhat manageable
+pieces, and keep "meta text" - plans, sketches and such - together with the final result
+(story itself).
 
 ## How does it look like?
 
