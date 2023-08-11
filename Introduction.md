@@ -1,5 +1,3 @@
-# MaweJS
-
 Looking for an editor for your story?
 
 Notepad, Word and Googledocs are too little, Scrivener, Manuskript and yWriter are too much?
