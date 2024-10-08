@@ -14,7 +14,7 @@ At first I wrote them on regular text editor. I can't remember which one, but I 
 
 Eventually my stories grew larger. I started to split them to separate files. I was already using LaTeX: I made my [Master's Thesis](https://github.com/mkoskim/MScThesis) with it, and I knew it can handle larger texts. It was pretty logical to start writing stories to LaTeX format. So, I splitted my stories to multiple text files and used my coding editor to work with them, quite the same way I do coding.
 
-# MOE, Markus' Own Editor
+# MOE, My Own Editor
 
 LaTex format is just not really meant to write story manuscripts, but for layouting text. I started to build "text-to-LaTeX" converter named "texifier". Moreover, I realized that if the text is in multiple files, managing them gets harder. I had one "index file" with LaTex \include directives to control the order of text files in the draft.
 
@@ -46,11 +46,11 @@ Getting the touch to entire story, in MOE you need to export it to RTF, open it 
 
 Because of this, with MaweJS, not only I have already an export preview - I also eventually [want it editable](https://github.com/mkoskim/mawejs/issues/60)!
 
-# MAWE, My/Markus' Advanced Writer's Editor
+# MAWE, Mawe Advanced Writer's Editor
 
 To overcome the real drawback of MOE, I was thinking, that hey, this is software, can't it just put all the scenes in one element, following each other, and edit them there? Just list them like they are listed in the index, and place a TextBox to edit them?
 
-Meet [Mawe (My/Markus' Advanced Writer's Editor)](https://github.com/mkoskim/mawe)
+Meet [Mawe (Mawe, Advanced Writer's Editor)](https://github.com/mkoskim/mawe)
 
 Mawe keeps the story internally in a tree just like MOE (and other structured editors), but it expands the tree to a text block to edit the story.
 
