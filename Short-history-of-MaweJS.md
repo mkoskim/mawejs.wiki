@@ -1,6 +1,10 @@
-## Early Years
+# Early Years
+
+## Cartoons and Graphic Novels...
 
 The roots of MaweJS lie around 2005. From around -95 I was drawing cartoons. I hated to draw 'intermediate panels', panels that only take the story forward but have no interesting graphical elements. I started to replace them with text. Eventually I replaced more and more panels with text, until the cartoons were more like graphic novels in that sense, that they were more text and less pictures.
+
+## ...to Stories
 
 I started to wonder, that if I like to tell a story, do I really need to draw it?
 
@@ -10,7 +14,7 @@ At first I wrote them on regular text editor. I can't remember which one, but I 
 
 Eventually my stories grew larger. I started to split them to separate files. I was already using LaTeX: I made my [Master's Thesis](https://github.com/mkoskim/MScThesis) with it, and I knew it can handle larger texts. It was pretty logical to start writing stories to LaTeX format. So, I splitted my stories to multiple text files and used my coding editor to work with them, quite the same way I do coding.
 
-## MOE, Markus' Own Editor
+# MOE, Markus' Own Editor
 
 LaTex format is just not really meant to write story manuscripts, but for layouting text. I started to build "text-to-LaTeX" converter named "texifier". Moreover, I realized that if the text is in multiple files, managing them gets harder. I had one "index file" with LaTex \include directives to control the order of text files in the draft.
 
@@ -42,7 +46,7 @@ Getting the touch to entire story, in MOE you need to export it to RTF, open it 
 
 Because of this, with MaweJS, not only I have already an export preview - I also eventually [want it editable](https://github.com/mkoskim/mawejs/issues/60)!
 
-## MAWE, My/Markus' Advanced Writer's Editor
+# MAWE, My/Markus' Advanced Writer's Editor
 
 To overcome the real drawback of MOE, I was thinking, that hey, this is software, can't it just put all the scenes in one element, following each other, and edit them there? Just list them like they are listed in the index, and place a TextBox to edit them?
 
@@ -76,7 +80,7 @@ Its only drawback is that it was written with Python and GTK. As such, it can on
 
 MawePY really has lots of unfinished features. For example, it does not have DnD-able index like MOE did. But the sole reason for those missing features is that I realized that going with Python/GTK won't take me anywhere. I just lost my motivation to go forward with that path.
 
-## MaweJS
+# MaweJS
 
 At this point it is good to understand, that text and story editors like MOE, MawePY, Notepad and Manuskript, are not really programming challenges. They don't contain any really difficult algorithms inside. They are much more a User Interface challenges. The real challenge is to make the internal story representation as easy and fluent to edit as possible.
 
