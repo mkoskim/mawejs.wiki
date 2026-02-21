@@ -20,9 +20,11 @@ When I meet a plantser and ask what tool s/he uses, I get the response that it i
 
 ## ROI and Marketing
 
-Now, think about it a little. I go to some venture financier, and tell my idea: I am going to make a Wordpad with drag-and-droppable index. That is what MaweJS basically is, at least at surface. I say, that making it will take something like 5 man years, so I ask for half a million to make Wordpad with DnD-index.
+Now, think about it a little. I go to some venture financier, and tell my idea:
 
-Would you give me the money to do that?
+> I am going to make a Wordpad with drag-and-droppable index. Making that will take something like 5 man years, so I ask for half a million to make Wordpad with DnD-index.
+
+Would you give me the money to do that? Half a million for a Wordpad with dnd'able index?
 
 Mostly the answer is no.
 
