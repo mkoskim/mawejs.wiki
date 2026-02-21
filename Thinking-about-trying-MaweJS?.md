@@ -156,6 +156,14 @@ After a week, you say, that this editor was not for me. It didn't help me to acc
 
 Your original imported file remains untouched. Nothing is lost.
 
+Still, I bet that you will be missing several features afterwards:
+
+* Drag-and-droppable index: After MaweJS, you will never be the same. You miss it in Word, Googledocs and everywhere.
+* Folding: Whenever you are later working with Word, Googledocs or anything, you will miss the folding feature. I guarantee you that.
+* Metatext within a text: You will miss this feature, to be able to write comments and such within the text.
+
+If you miss them hard enough, you give MaweJS another try. If not, that is OK, too.
+
 ## I really like it, but...
 
 You found out that yes, really, this is the way I could get my stories done. But you are still unsure, because trusting your 100,000 word novel projects to a tool you have used for a week feels insecure. Here are some things to help you with that decision.
