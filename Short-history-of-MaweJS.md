@@ -20,7 +20,7 @@ LaTex format is just not really meant to write story manuscripts, but for layout
 
 What you get if you combine a programmer and a writer? You get a home-brewn writing software - both MOE and yWriter share this same background! I really tried to find myself an editor which does the thing I want, but couldn't find any.
 
-So, meet [MOE, Markus' Own Editor](https://github.com/mkoskim/moe).
+So, meet [MOE, Markus' Own Editor](https://github.com/mkoskim/moe). The initial commit in GitHub is dated Dec 25, 2014 - but the development of MOE started around 2007. From this perspective, MOE/MAWE has been around 20 years.
 
 MOE was written with Python & GTK. Its main feature is that the text is split to smaller pieces, which can be rearranged with drag-n-drop. MOE saves the text in XML format, as it was back then one of the best supported hierarchial file format.
 
