@@ -100,7 +100,7 @@ That works, but it is bit inefficient for large text blocks. In file menu, MaweJ
 
 The next thing that happens is that MaweJS opens an import dialog.
 
-<img width="1101" height="410" alt="image" src="https://github.com/user-attachments/assets/601504d2-6f6f-49f3-a89f-4ccc2075190b" />
+<img alt="image" src="https://github.com/user-attachments/assets/601504d2-6f6f-49f3-a89f-4ccc2075190b" />
 
 What you should pay attention to is the selections at the right hand: act, chapter and scene prefixes.
 
