@@ -6,31 +6,33 @@ Why did I spend my free time building this? Why build a new editor at all? Haven
 
 And the answer is: I have made MaweJS because there is no tool for me at the market.
 
-But this leads to another question: writers can be coarsely divided to planners, pantsers and plantsers. Plantsers are the vast majority. Still, the marketing caters planners (Scrivener, yWriter, Manuscript, Novelibre) and pantsers (Word, Notepad, Wordpad). If plantsers are the majority, why don't them have a dedicated writing tool?
+But this leads to another question: writers can be coarsely divided to planners, pantsers and plantsers. Plantsers are the vast majority. Still, the marketing caters for planners (Scrivener, yWriter, Manuscript, Novelibre) and pantsers (Word, Notepad, Wordpad). If plantsers are the majority, why don't them have a dedicated writing tool?
 
 The answer is complex.
 
 ## I don't like it, but I use it
 
-When I meet a plantser and ask what tool s/he uses, and get the response, it is mostly something like this:
+When I meet a plantser and ask what tool s/he uses, I get the response that it is mostly something like this:
 
-1) "I use word, because structured tools are too heavy for me" - I use Word, because it does not necessarily suit my purposes, but it gets the work done. Fair enough. Many of them - like me - have tried more strucutred editors, and became to a conclusion that it is just too complex and clumpsy to use. Many of these people already say they are "pantsers", because, you know, Scrivener-type tools are for planners.
+1) "I use word, because structured tools are too heavy for me" - I use Word, because it does not necessarily suit my purposes, but it gets the work done. Fair enough. Many of them - like me - have tried more structured editors, and became to a conclusion that it is just too complex and clumpsy to use. Many of these people already say they are "pantsers", because, you know, Scrivener-type tools are for planners.
 
-2) "I use Scrivener because Word is too light, even if it feels complex" - I use Scrivener, because Word was too little for me, and even that Scrivener-type software is far too much. I paid for that software and I have learned to live with that.
+2) "I use Scrivener because Word is too light, even if it feels complex" - I use Scrivener, because Word was too little for me, even that Scrivener-type software is far too much. I paid for that software and I have learned to live with that.
 
 ## ROI and Marketing
 
-Now, think about it a little. I go to some venture financier, and tell my idea: I am going to make a Wordpad with drag-and-droppable index. That is what MaweJS basically is, at least at surface. I say, that making it will take something like 5 man years, so I ask for half a million to make Wordpad with DnD-index. Would you give me the money to do that?
+Now, think about it a little. I go to some venture financier, and tell my idea: I am going to make a Wordpad with drag-and-droppable index. That is what MaweJS basically is, at least at surface. I say, that making it will take something like 5 man years, so I ask for half a million to make Wordpad with DnD-index.
+
+Would you give me the money to do that?
 
 Mostly the answer is no.
 
 The thing here is that it is not easy to make an editor, which is unstructured outside, and structured inside. The core difficulty is keeping a tree-structured model while presenting a flat writing surface.
 
-It was really only possible because of SlateJS and ProseMirror -style low level editor components, which do not crash when editing structures. But even with SlateJS, the amount of work to make it really work is unbelievable. Off-the-self SlateJS basically supports the idea, that if you add <li> tag, it is surrounded by <ol> or <ul> tags. It handles wrapping, merging and splitting. But to make it support structured text is totally another level of work, which you can see, if you take a peek to my slatejs folder:
+It was really only possible because of SlateJS and ProseMirror -style low level editor components, which do not crash when editing structures. But even with SlateJS, the amount of work to make it really work is unbelievable. Off-the-self SlateJS basically supports the idea, that if you add `<li>` tag, it is surrounded by `<ol>` or `<ul>` tags. It handles wrapping, merging and splitting. But to make it support structured text is totally another level of work, which you can see, if you take a peek to my slatejs folder:
 
 https://github.com/mkoskim/mawejs/tree/master/src/gui/slatejs
 
-“Five man years” is an exaggeration — but even as a part-time project, the effort is significant. I might have developed MaweJS since 2019, but only parttime and only partially. But the amount of work is still considerable.
+“Five man years” is an exaggeration — but even as a part-time project, the effort is significant. I might have developed MaweJS since 2019, but only parttime and only partially. The amount of work is still considerable.
 
 ## Word, Googledocs and others
 
