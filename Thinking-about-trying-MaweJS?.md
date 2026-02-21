@@ -87,9 +87,9 @@ This is mawe version 2 file and the current version is 6. You can also see, that
 
 # Importing files
 
-How do you bring texts from other source to MaweJS? By importing them.
+How do you bring texts from other source to MaweJS?
 
-Import is a technical term that means to bring in non-native formats to a software. With MaweJS it means bringing non-mawe files to an editor.
+By importing them. Import is a technical term that means to bring in non-native formats to a software. With MaweJS it means bringing non-mawe files to an editor.
 
 Now the simplest way to bring text to MaweJS is just copy-paste. Just mark some text in some other editor or browser, copy it, and paste it to MaweJS. By all means, try that first! For example, load the tutorial, and paste text from browser to it.
 
