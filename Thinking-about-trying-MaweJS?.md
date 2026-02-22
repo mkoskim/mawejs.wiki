@@ -100,7 +100,9 @@ The next thing that happens is that MaweJS opens an import dialog.
 
 ![image](https://github.com/user-attachments/assets/601504d2-6f6f-49f3-a89f-4ccc2075190b)
 
-What you should pay attention to is the selections at the right hand: act, chapter and scene prefixes. If these fields are empty, the text will be imported as one large scene, and you need to do the splitting manually.
+What you should pay attention to is the selections at the right hand: act, chapter and scene prefixes.
+
+If these fields are empty, the text will be imported as one large scene, and you need to do the splitting manually.
 
 But if the file you are importing in has some prefix for act/part (many times "part"), chapter (many times "chapter") and scene level headers (many times a separator like "* * *" or "- - -"), give them here in import dialog. You will see the effect at the left-hand index, if the prefix you gave is working. When it is working, the index looks right.
 
