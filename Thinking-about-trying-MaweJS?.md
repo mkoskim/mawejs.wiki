@@ -116,7 +116,7 @@ Try first this. Try first importing with "examples/import/Frankenstein.txt", and
 
 You have now tried basic features. But is this editor really for me?
 
-For that purpose, you need some of your unfinished: an idea you have sketched, an unfinished story - something that is not ready yet. MaweJS is designed for drafting, restructuring and finishing a story — not for archiving a completed one. If your text is already complete and requires no further editing, you probably will not benefit much from using it. To see if MaweJS really works for you, take something unfinished and give like one week to try to get it finished. Whether you finish the draft or not, you will know if the editor supports your way of working.
+For that purpose, you need something unfinished: an idea you have sketched, an unfinished story - something that is not ready yet. MaweJS is designed for drafting, restructuring and finishing a story. A complete draft will not give you anything valuable, it is still completed manuscript even if you load it to MaweJS. To see if MaweJS really works for you, take something unfinished and give like one week to try to get it finished. Whether you finish the draft or not, you will know if the editor supports your way of working.
 
 ## Preparations
 
