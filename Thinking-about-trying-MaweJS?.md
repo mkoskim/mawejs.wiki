@@ -104,7 +104,13 @@ What you should pay attention to is the selections at the right hand: act, chapt
 
 If these fields are empty, the text will be imported as one large scene, and you need to do the splitting manually.
 
-But if the file you are importing in has some prefix for act/part (many times "part"), chapter (many times "chapter") and scene level headers (many times a separator like "* * *" or "- - -"), give them here in import dialog. You will see the effect at the left-hand index, if the prefix you gave is working. When it is working, the index looks right.
+But if the file you are importing in has some prefix for:
+
+- act/part, many times "part" or "#" in MD (Mark-Down) text files,
+- chapter, many times "chapter" or "##" in MD files, and
+- scene, many times a separator like "* * *" or "- - -".
+
+Give them here in import dialog. You will see the effect at the left-hand index, if the prefix you gave is working. When it is working, the index looks right.
 
 For example: Frankenstein text file has named the chapters like "Chapter 1", "Chapter 2" and so on. Give chapter prefix e.g. "chapter", and import tool will automatically split the text to chapters. Try first importing with "examples/import/Frankenstein.txt".
 
@@ -122,7 +128,7 @@ Some preparation to make your draft easier to import can make the import much sm
 
 1. Check if you can add some sort of prefix to your act, chapter and scene breaks, if you don't have them already. The details depend heavily on the editor you are using. For example, Word and Google Docs give you some options to give prefixes for headings, and use them.
 
-2. If you have given descriptive names to your scenes, chapters and acts, try to get them exported. The best possible format is something like: "Chapter: Albert meets Anna" - it has prefix, and a short description about the content. If you can import these to MaweJS, it saves you manual work.
+2. If you have given descriptive names to your scenes, chapters and acts, try to get them exported. The best possible format is something like "Chapter: Albert meets Anna" or MD-style "## Albert meets Anna" - it has prefix, and a short description about the content. If you can import these to MaweJS, it saves you manual work.
 
 The next step is to try to import the text, either from exported file or from clipboard. Once you see in MaweJS's import dialog that the prefixes are working, press import.
 
