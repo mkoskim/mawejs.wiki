@@ -1,6 +1,6 @@
 # I could try, but...
 
-You read the README. You are a bit interested to see, what MaweJS is about, how it really works, and if it suits your purposes or not. This page is meant to give you necessary information about making that decision.
+You read the README. You are a bit interested to see, what MaweJS is about, how it really works, and if it suits your needs or not. This page is meant to give you necessary information about making that decision.
 
 # Getting MaweJS
 
