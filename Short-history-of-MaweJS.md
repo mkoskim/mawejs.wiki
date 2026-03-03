@@ -40,6 +40,8 @@ NOTE: Now I remember. It was just the other way, pressing `Alt-M` merged the sce
 
 The other drawback - believe or not! - was the arbitrary deep tree structure. I made it because why not? The GTK TreeView component don't care how deep your tree is. But eventually it became very clear to me, why yWriter and other such writer's editors have fixed tree depth (yWriter has chapters which can contain scenes; nothing more).
 
+### The Real Drawback
+
 The real drawback in MOE - just like other similarly operating software like yWriter, Manuskript and Scrivener - is that you are looking your story from very, very narrow window. You craft it seeing just one scene at time. If you get ideas to other scenes while writing, you need to go to that scene, add it there, and get back.
 
 Getting the touch to entire story, in MOE you need to export it to RTF, open it with OpenOffice and get back to editor to fix it. More modern structured editors probably have "draft preview" feature, where you can read your full draft without needing to export it.
