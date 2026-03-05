@@ -2,52 +2,9 @@
 
 You read the README. You are a bit interested to see, what MaweJS is about, how it really works, and if it suits your needs or not. This page is meant to give you necessary information about making that decision.
 
-# Getting MaweJS
-
-MaweJS is an independent open-source project distributed directly via GitHub. Thus installation may involve a few manual steps instead of a single “click-and-install” button.
+For downloads, installation, Windows security warnings, and running from source, see [Getting MaweJS](https://github.com/mkoskim/mawejs/wiki/Getting-MaweJS).
 
 You do not need an account. The application runs locally, and your files stay on your own machine.
-
-## Binaries
-
-**Linux** users can download AppImage binary, which is included in each release: https://github.com/mkoskim/mawejs/releases
-
-On newer Ubuntu versions, Electron-based AppImages may require the `--no-sandbox` flag:
-
-    $ mawejs-x.y.z.AppImage --no-sandbox
-
-This is related to changes in Ubuntu’s packaging policies for Chromium and Electron, not to MaweJS specifically.
-
-**Windows** and **MacOS** need paid code signing certificates and I don't have them. I am currently investigating possibilities to make Windows binary builds for releases, see:
-
-- [CI/CD: GitHub Actions](https://github.com/mkoskim/mawejs/issues/104)
-- [Build: Windows .EXE](https://github.com/mkoskim/mawejs/issues/404)
-- [Open source keys for Windows binary?](https://github.com/mkoskim/mawejs/issues/442)
-
-## Running from sources
-
-To run MaweJS from sources, you need two tools, `npm` and `git`. Check if you have them:
-
-    $ git -v
-    $ npm -v
-
-If you don't, install them for your system.
-
-Once you have both tools, clone the repository, install dependencies and run MaweJS:
-
-    $ git clone https://github.com/mkoskim/mawejs.git
-    $ cd mawejs
-    mawejs$ npm install
-    mawejs$ npm run dev
-
-**Linux:** Some newer Ubuntu versions require adjusting the Chromium sandbox permissions. There is a helper target:
-
-    mawejs$ npm run fix
-
-It uses sudo and will ask for your password. Manual commands:
-
-    mawejs$ sudo chown root node_modules/electron/dist/chrome-sandbox
-    mawejs$ sudo chmod 4755 node_modules/electron/dist/chrome-sandbox
 
 # First steps
 
