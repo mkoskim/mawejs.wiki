@@ -10,7 +10,7 @@ You do not need an account. The application runs locally, and your files stay on
 
 ## Binaries
 
-Linux users can download AppImage binary, which is included in each release: https://github.com/mkoskim/mawejs/releases
+**Linux** users can download AppImage binary, which is included in each release: https://github.com/mkoskim/mawejs/releases
 
 On newer Ubuntu versions, Electron-based AppImages may require the `--no-sandbox` flag:
 
@@ -18,11 +18,11 @@ On newer Ubuntu versions, Electron-based AppImages may require the `--no-sandbox
 
 This is related to changes in Ubuntu’s packaging policies for Chromium and Electron, not to MaweJS specifically.
 
-Windows and MacOS need paid code signing certificates and I don't have them. I am currently investigating possibilities to make Windows binary builds for releases, see:
+**Windows** and **MacOS** need paid code signing certificates and I don't have them. I am currently investigating possibilities to make Windows binary builds for releases, see:
 
-- #442
-- #404
-- #104
+- [CI/CD: GitHub Actions](https://github.com/mkoskim/mawejs/issues/104)
+- [Build: Windows .EXE](https://github.com/mkoskim/mawejs/issues/404)
+- [Open source keys for Windows binary?](https://github.com/mkoskim/mawejs/issues/442)
 
 ## Running from sources
 
