@@ -4,11 +4,11 @@ You read the README. You are a bit interested to see, what MaweJS is about, how 
 
 # Getting MaweJS
 
-MaweJS is an independent open-source project distributed directly via GitHub. It is not published through commercial app stores. Because of modern platform requirements (code signing certificates on Windows/macOS and security policies affecting Electron apps on Linux), installation may involve a few manual steps instead of a single “click-and-install” button.
+MaweJS is an independent open-source project distributed directly via GitHub. Thus installation may involve a few manual steps instead of a single “click-and-install” button.
 
 You do not need an account. The application runs locally, and your files stay on your own machine.
 
-## Linux binary
+## Binaries
 
 Linux users can download AppImage binary, which is included in each release: https://github.com/mkoskim/mawejs/releases
 
@@ -16,7 +16,13 @@ On newer Ubuntu versions, Electron-based AppImages may require the `--no-sandbox
 
     $ mawejs-x.y.z.AppImage --no-sandbox
 
-This is related to Ubuntu’s packaging policies for Chromium and Electron, not to MaweJS specifically.
+This is related to changes in Ubuntu’s packaging policies for Chromium and Electron, not to MaweJS specifically.
+
+Windows and MacOS need paid code signing certificates and I don't have them. I am currently investigating possibilities to make Windows binary builds for releases, see:
+
+- #442
+- #404
+- #104
 
 ## Running from sources
 
